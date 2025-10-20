@@ -36,3 +36,10 @@ const teamMembers = [
     img: "img/female3.png"
   }
 ];
+
+for (let i = 0; i < teamMembers.length; i++) {
+  const user = teamMembers[i]
+  const {name, role, email, img} = user
+  console.log(name, role, email, img);
+  // cycles single keys in the object arrays
+}

@@ -37,9 +37,29 @@ const teamMembers = [
   }
 ];
 
+const rowEl = document.querySelector(".row")
+
 for (let i = 0; i < teamMembers.length; i++) {
   const user = teamMembers[i]
-  const {name, role, email, img} = user
+  const { name, role, email, img } = user
   console.log(name, role, email, img);
   // cycles single keys in the object arrays
+
+  const cardCreation = `
+  <div class="col col-md-6 col-lg-4 d-flex justify-content-center py-3">
+    <div class="card" style="width: 18rem;">
+      <img src="./assets/${img}" class="card-img-top" alt="user-pic">
+      <div class="card-body">
+        <h5 class="card-title">${name}</h5>
+        <p class="card-text">
+          My role is: ${role} <br>
+          And my e-mail is: ${email}
+        </p>
+      </div>
+    </div>
+  </div>
+  `
+// add my card and make it so that it repeats in rowEl
+  rowEl.innerHTML += cardCreation
 }
+
